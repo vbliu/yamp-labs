@@ -1,0 +1,14 @@
+int main() {
+    int    a, b, c;
+    double p, e, f;
+
+    a = 120;
+    b = a + a;
+    c = b + b + a;
+
+    p = 3.14159265;
+    e = 2.718281828;
+    f = p + e;
+
+    return a;
+}

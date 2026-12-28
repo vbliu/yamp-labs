@@ -1,0 +1,15 @@
+double main() {
+    int    a, b, c, d;
+    double e, f, g, h, a;
+
+    a = 123.0;
+    b = a + dtoi(a);
+    c = b - a + d;
+    q = main;
+
+    e = 123;
+    f = a - e;
+    g = itod(e + f + h);
+
+    return a;
+}
